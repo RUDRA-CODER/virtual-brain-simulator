@@ -1,0 +1,5 @@
+{
+  "name": "8085 Status Bit Lab",
+  "description": "A dynamic virtual lab for exploring Status Bit Conditions (Flags) in the 8085 microprocessor.",
+  "requestFramePermissions": []
+}
